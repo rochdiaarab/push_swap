@@ -291,7 +291,7 @@ In Push_swap, the number of emitted instructions is different from the CPU time 
 For example, a rotation counts as one stack instruction but may require traversing a linked list.
 
 | Component | Complexity |
-|---|---|
+|---------------------------------|
 | Push and swap operations | O(1) |
 | Rotate and reverse rotate | O(n) |
 | Stack storage | O(n) |
